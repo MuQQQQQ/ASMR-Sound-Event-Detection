@@ -24,7 +24,7 @@
 
 ## 项目简介
 
-本项目提供了一套完整的ASMR音频声音事件检测（Sound Event Detection, SED）流程，涵盖数据标注转换、模型训练、音频推理、预测结果导出、Label Studio 辅助标注以及最终的 ASMR 音频时间轴可视化。
+本项目提供了一套完整的ASMR音频声音事件检测（Sound Event Detection, SED）流程，涵盖数据标注转换、模型训练、音频推理、预测结果导出、Label Studio 辅助标注以及最终的 ASMR 音频时间轴可视化。演示视频：https://www.bilibili.com/video/BV1CKCkznE6b
 
 模型以音频波形为输入，通过Mel Spectrogram + ResNet + Conformer提取时频特征，并对音频进行逐帧（frame-level）声音事件预测。项目主要面向 ASMR 音频中的人声、食音、口腔音、呼吸声以及不同类型的摩擦/刮擦等声音事件。
 
@@ -566,7 +566,7 @@ python src/all_in_one.py \
 
 ## Project Overview
 
-This project provides a complete pipeline for **Sound Event Detection (SED) on ASMR audio**, covering annotation conversion, model training, audio inference, prediction export, Label Studio-assisted annotation, and final ASMR timeline visualization.
+This project provides a complete pipeline for **Sound Event Detection (SED) on ASMR audio**, covering annotation conversion, model training, audio inference, prediction export, Label Studio-assisted annotation, and final ASMR timeline visualization. Demo video: https://www.bilibili.com/video/BV1CKCkznE6b
 
 The model takes raw audio waveforms as input and uses a **Mel Spectrogram + ResNet + Conformer** architecture to extract time-frequency features and perform frame-level sound event prediction.
 
